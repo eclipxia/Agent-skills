@@ -31,6 +31,9 @@ where it helps, `references/` and `scripts/` that the agent reads on demand.
 - **`school-help`**: helps with coursework code in small, user-confirmed
   pieces, documents what and why, and marks the code as AI-assisted so the
   student is not accused of plagiarism.
+- **`note-creator`**: turns course material in `source/` into simple,
+  navigable study notes in `notes/` (LaTeX or HTML/CSS/JS), following the
+  source's chapters, with graphs and images where they help.
 
 The Fabric skills work together: `minecraft-utility-mod` and
 `baritone-integration` defer to `fabric-mod` for choosing hooks, and
