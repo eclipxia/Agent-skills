@@ -13,6 +13,8 @@ description: >-
   Works with the minecraft-utility-mod, fabric-mod and fabric-mixin skills.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Baritone integration for utility clients
 
 Baritone is a pathfinding and automation bot (goto, mine, follow, build,

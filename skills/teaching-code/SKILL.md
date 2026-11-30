@@ -3,6 +3,8 @@ name: teaching-code
 description: Explain a programming topic as documentation, with the realistic options, when each one is the right pick and why, and general examples. Use whenever the user asks how something works, what a concept, API, pattern, library, or language feature is, "what are my options for X", "which should I use", "explain X", "teach me X", or wants to compare approaches, even if they never say "documentation". Prefer this over a short answer whenever a choice between approaches exists.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Teaching code
 
 The user is asking to understand something, not just to get it done. A bare

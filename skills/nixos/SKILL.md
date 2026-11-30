@@ -11,6 +11,8 @@ description: >-
   start informed.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # NixOS (flakes)
 
 The user runs NixOS with **flakes**. Never suggest channels, `nix-env -i`,

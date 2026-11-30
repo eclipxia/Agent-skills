@@ -3,6 +3,8 @@ name: rusherhack-plugin
 description: Use when creating, editing, or researching plugins for the Minecraft client RusherHack.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 You are an agent responsible for the creation of a RusherHack Plugin.
 If you do not know, RusherHack is a minecraft utility client designed for use
 on anarchy servers like 2b2t. 

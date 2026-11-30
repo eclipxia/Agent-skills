@@ -12,6 +12,8 @@ description: >-
   is justified. Not for Forge/NeoForge mixins or Paper plugins.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Writing Fabric mixins
 
 A mixin patches Minecraft's bytecode at load time. It is the right tool only

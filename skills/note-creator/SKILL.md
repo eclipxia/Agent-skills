@@ -3,6 +3,8 @@ name: note-creator
 description: Turn course material into clear, simple, easy-to-navigate study notes, written as LaTeX or as HTML/CSS/JS, with graphs and images where they help. Use whenever the user asks for help with notes, such as making, writing, summarizing, organizing, restructuring or improving notes, study notes, a cheat sheet, or a summary of slides, a textbook, a PDF, lecture material, or a source/ folder, even if they do not say "note-creator".
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Note creator
 
 The user wants notes they can actually learn from. Good notes are simple to

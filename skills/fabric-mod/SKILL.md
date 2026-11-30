@@ -13,6 +13,8 @@ description: >-
   or RusherHack plugins.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Fabric client-side mod development
 
 This skill helps you write client-side Fabric mods that lean on **Fabric API**

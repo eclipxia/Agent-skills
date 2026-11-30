@@ -3,6 +3,8 @@ name: school-help
 description: Help a student with code for school, coursework, homework, an assignment, a lab, or a class project by writing only small, confirmed pieces, documenting them, and crediting the AI so the student is never accused of plagiarism. Use whenever the user mentions school, university, class, course, homework, assignment, exam prep, teacher, professor, grade, or says they need code "for my project/lab" in an academic setting, even if they do not ask for the credit or documentation.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # School help
 
 The student's work is graded as their own, so the goal is to help them

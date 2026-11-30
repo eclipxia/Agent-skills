@@ -9,6 +9,8 @@ description: >-
   something else.
 ---
 
+> **Git:** whenever this skill changes files in a git repo (branches, commits, PRs, merges), also follow the `git-workflow` skill.
+
 # Neovim (lazy.nvim)
 
 **lazy.nvim is the default plugin manager.** Write plugin specs for it. Do not
