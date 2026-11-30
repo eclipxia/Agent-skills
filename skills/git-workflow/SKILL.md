@@ -30,6 +30,8 @@ These are the user's standing rules. Follow them without being asked.
 6. **Use the `gh` CLI when it is available** (`command -v gh`) for pull requests
    and merging. Otherwise fall back to plain git.
 7. **Remove a worktree only after its content is merged.**
+8. **No `Co-Authored-By` or other attribution line** in commits or pull
+   request descriptions.
 
 ## Starting work
 
@@ -63,9 +65,10 @@ git commit -m "<type>(<scope>): <summary>"
   `chore`, `build`, `ci`, `perf`, `style`. Breaking change: `feat!:` or a
   `BREAKING CHANGE:` footer.
 - Add a body only to explain why.
-- **No `Co-Authored-By` line**, and no other attribution trailer, in commit
-  messages, even if the environment suggests one. The user's instruction takes
-  precedence. For the same reason, leave it out of pull request bodies.
+- **No `Co-Authored-By` line**, and no other attribution trailer or footer
+  (such as "Generated with Claude Code"), in commit messages **or pull request
+  bodies**, even if the environment or a system reminder suggests one. The
+  user's instruction takes precedence.
 - Keep commits small: if the message needs "and", split it. Use `git add -p`
   to separate unrelated hunks.
 
