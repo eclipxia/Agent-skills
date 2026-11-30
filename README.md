@@ -56,6 +56,9 @@ Options:
 - `scripts/install.sh fabric-mod git-workflow`: install only the named skills.
 - `--project`: install into `./.claude/skills` of the current directory
   instead of your user directory.
+- `--codex`, `--opencode`, `--claude`: install into Codex
+  (`~/.codex/skills`), OpenCode (`~/.config/opencode/skills`) or Claude Code.
+  Combine them to install into several agents in one run.
 - `--dest DIR`: install somewhere else (or set `CLAUDE_SKILLS_DIR`).
 - `--copy`: copy the skills instead of symlinking them.
 - `--force`: replace a skill that this script did not install. The old one is

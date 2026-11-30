@@ -12,6 +12,7 @@ marker=".installed-by-agent-skills"
 mode=link
 force=0
 names=()
+targets=()
 
 usage() {
   cat <<USAGE
@@ -23,6 +24,11 @@ Options:
   --dest DIR   Install into DIR (default: \$CLAUDE_SKILLS_DIR or
                ~/.claude/skills)
   --project    Install into ./.claude/skills of the current directory
+  --claude     Also install into Claude Code (~/.claude/skills)
+  --codex      Also install into Codex (~/.codex/skills, or \$CODEX_HOME/skills)
+  --opencode   Also install into OpenCode (~/.config/opencode/skills)
+               Combine the agent flags to install into several at once;
+               with none, the default destination is used.
   --copy       Copy the skills instead of symlinking them
   --force      Replace a skill that this script did not install; the old one
                is moved to <dest>.bak/<name>.<timestamp>
@@ -35,6 +41,9 @@ while [ $# -gt 0 ]; do
     --dest) [ $# -ge 2 ] || { echo "--dest needs a directory" >&2; exit 2; }
             dest="$2"; shift 2 ;;
     --project) dest="$PWD/.claude/skills"; shift ;;
+    --claude) targets+=("$HOME/.claude/skills"); shift ;;
+    --codex) targets+=("${CODEX_HOME:-$HOME/.codex}/skills"); shift ;;
+    --opencode) targets+=("${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills"); shift ;;
     --copy) mode=copy; shift ;;
     --force) force=1; shift ;;
     -h|--help) usage; exit 0 ;;
@@ -42,6 +51,17 @@ while [ $# -gt 0 ]; do
     *) names+=("$1"); shift ;;
   esac
 done
+
+# Several agents requested: run once per destination.
+if [ ${#targets[@]} -gt 0 ]; then
+  rc=0
+  fwd=(); [ "$mode" = copy ] && fwd+=(--copy); [ "$force" -eq 1 ] && fwd+=(--force)
+  for t in "${targets[@]}"; do
+    echo "== $t"
+    "${BASH_SOURCE[0]}" --dest "$t" "${fwd[@]+"${fwd[@]}"}" "${names[@]+"${names[@]}"}" || rc=1
+  done
+  exit "$rc"
+fi
 
 # Every directory under skills/ that has a SKILL.md is a skill.
 available=()
