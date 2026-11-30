@@ -39,6 +39,9 @@ The Fabric skills work together: `minecraft-utility-mod` and
 `baritone-integration` defer to `fabric-mod` for choosing hooks, and
 `fabric-mod` hands off to `fabric-mixin` when a mixin is needed.
 
+Anyone is welcome to use these skills and modify them for their own needs.
+Fork the repo, edit the `SKILL.md` files, or delete the skills you do not want.
+
 ## Install
 
 ```bash
