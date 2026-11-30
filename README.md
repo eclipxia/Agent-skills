@@ -24,6 +24,9 @@ where it helps, `references/` and `scripts/` that the agent reads on demand.
   build your own pathfinder instead.
 - **`git-workflow`**: one worktree per branch, short-lived `feat/*` branches,
   small conventional commits, rebase-only merges, and `gh` when available.
+- **`jujutsu`**: the `git-workflow` rules for [jj](https://github.com/jj-vcs/jj)
+  repos: workspace per branch, `feat/*` bookmarks, small conventional commits,
+  rebase-only merges, `gh` for PRs.
 - **`rusherhack-plugin`**: creating and editing plugins for the RusherHack
   client.
 - **`teaching-code`**: explains a programming topic as documentation: the

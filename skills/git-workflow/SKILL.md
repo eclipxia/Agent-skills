@@ -12,6 +12,8 @@ description: >-
 
 # Git workflow
 
+> **jj:** if the repo has a `.jj/` directory, use the `jujutsu` skill instead.
+
 These are the user's standing rules. Follow them without being asked.
 
 ## Rules
