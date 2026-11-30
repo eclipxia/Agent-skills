@@ -92,7 +92,10 @@ a hard requirement, not polish.
   hover states, and placeholder text. Pastel tint plus mid-grey text is the usual
   failure; use a light tint with near-black text, or a dark tint with
   near-white text.
-- If you ship dark mode, check both themes separately.
+- Support dark mode: follow the system setting by default (Tailwind `dark:`
+  variants or `prefers-color-scheme`) and add a small toggle that remembers the
+  choice. Check both themes separately; dark mode is where contrast most often
+  slips (grey text on near-black, tinted blocks that stay too bright).
 - Never rely on colour alone to tell block types apart; add a label or icon too.
 - Verify with numbers, not by eye: compute the WCAG ratio for each pair with a
   short script (relative luminance formula) or a contrast checker, and fix
