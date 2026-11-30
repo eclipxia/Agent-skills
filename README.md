@@ -26,6 +26,8 @@ where it helps, `references/` and `scripts/` that the agent reads on demand.
   small conventional commits, rebase-only merges, and `gh` when available.
 - **`rusherhack-plugin`**: creating and editing plugins for the RusherHack
   client.
+- **`teaching-code`**: explains a programming topic as documentation: the
+  realistic options, when each is the right pick and why, and general examples.
 
 The Fabric skills work together: `minecraft-utility-mod` and
 `baritone-integration` defer to `fabric-mod` for choosing hooks, and
