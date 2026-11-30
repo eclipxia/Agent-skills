@@ -41,6 +41,7 @@ The Fabric skills work together: `minecraft-utility-mod` and
 
 Anyone is welcome to use these skills and modify them for their own needs.
 Fork the repo, edit the `SKILL.md` files, or delete the skills you do not want.
+Licensed under the [MIT License](LICENSE).
 
 ## Install
 
