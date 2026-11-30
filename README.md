@@ -72,8 +72,12 @@ The installer never overwrites something it did not put there unless you pass
 `--force`, is safe to re-run, and removes its own installs of skills that have
 been deleted from the repo.
 
-The scripts are bash. On Windows, use WSL or Git Bash (symlinks need
-developer mode, or use `--copy`).
+The scripts are bash. On Windows, use the PowerShell versions instead
+(`scripts\install.ps1` and `scripts\update.ps1`). They take the same options
+as PascalCase switches: `-Codex`, `-OpenCode`, `-Claude`, `-Project`, `-Dest`,
+`-Copy`, `-Force`, and `-NoPull` for update. They link skills with directory
+junctions, so no admin rights or developer mode are needed. If scripts are
+blocked, run `powershell -ExecutionPolicy Bypass -File scripts\install.ps1`.
 
 ## Update
 
@@ -94,6 +98,7 @@ skills/<name>/references/     longer docs the agent reads when needed
 skills/<name>/scripts/        helper scripts the skill can run
 scripts/install.sh            install the skills
 scripts/update.sh             pull and reinstall
+scripts/install.ps1, update.ps1  the same two scripts for Windows PowerShell
 ```
 
 A directory under `skills/` is only a skill if it has a `SKILL.md`.
