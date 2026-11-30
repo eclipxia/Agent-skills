@@ -28,6 +28,9 @@ where it helps, `references/` and `scripts/` that the agent reads on demand.
   client.
 - **`teaching-code`**: explains a programming topic as documentation: the
   realistic options, when each is the right pick and why, and general examples.
+- **`school-help`**: helps with coursework code in small, user-confirmed
+  pieces, documents what and why, and marks the code as AI-assisted so the
+  student is not accused of plagiarism.
 
 The Fabric skills work together: `minecraft-utility-mod` and
 `baritone-integration` defer to `fabric-mod` for choosing hooks, and
